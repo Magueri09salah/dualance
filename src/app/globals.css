@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: #f2efe8;
+  --color-surface: #ffffff;
+  --color-text: #111111;
+  --color-text-muted: #777777;
+  --color-brand: #0b63d0;
+  --color-brand-glow: #3b8bff;
+  --color-border-soft: #dedbd4;
+  --font-mono: "Space Mono", monospace;
+  --font-display: "Instrument Serif", serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root.dark {
+  --color-background: #111111;
+  --color-surface: #1a1a1a;
+  --color-text: #f2efe8;
+  --color-text-muted: #888888;
+  --color-border-soft: #2a2a2a;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
 }
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+}
+
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+.animate-spin-slow { animation: spin-slow 20s linear infinite; }
+.animate-marquee { animation: marquee 20s linear infinite; }
+
+.font-serif { font-family: var(--font-display); }
+
+::selection { background-color: var(--color-brand); color: white; }
