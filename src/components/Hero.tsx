@@ -25,7 +25,13 @@ export default function Hero() {
               </text>
             </svg>
             <div className="absolute inset-0 flex items-center justify-center">
-              <div className="w-8 h-8 bg-brand rotate-45 rounded-sm" />
+                 <img 
+                  src="/LOGO DUALANCE-01.png" 
+                  alt="Dualance Logo" 
+                  width={50} 
+                  height={50}
+                  className="object-contain"
+                />
             </div>
           </div>
 

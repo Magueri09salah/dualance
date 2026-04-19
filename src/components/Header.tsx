@@ -15,7 +15,17 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border-soft">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="#" className="text-lg font-bold tracking-tight">Dualance<span className="text-brand">.</span></a>
+        <a href="#" className="text-lg font-bold tracking-tight">
+          <div className="flex gap-2 items-center text-[#0b63d0]">
+          <img 
+              src="/LOGO DUALANCE-01.png" 
+              alt="Dualance Logo" 
+              width={20} 
+              height={20}
+              className="object-contain" 
+            />Dualance
+          </div>
+        </a>
         <nav className="hidden md:flex items-center gap-6 text-xs uppercase tracking-widest text-text-muted">
           <a href="#services" className="hover:text-text transition">{t.services}</a>
           <a href="#process" className="hover:text-text transition">{t.work}</a>

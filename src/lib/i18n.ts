@@ -45,7 +45,7 @@ export const dict = {
       tags: ["IT & DIGITAL", "COMMUNICATION", "RH", "STRATÉGIE"],
       email: "contact@dualance.com",
       hours: "LUN → VEN · RÉPONSE SOUS 24H",
-      cta: "RÉSERVER UN APPEL →",
+      cta: "RÉSERVER UN APPEL →"
     },
     footer: { rights: "TOUS DROITS RÉSERVÉS", tagline: "◆  PARTENAIRE EN TRANSFORMATION" },
   },
